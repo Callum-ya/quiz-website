@@ -1,0 +1,339 @@
+{
+  "questions": [
+    {
+      "question": "How do you print text to the console in Python?",
+      "answer": "print",
+      "options": ["print", "echo", "System.out.println", "console.log"]
+    },
+    {
+      "question": "How do you print text to the console in Java?",
+      "answer": "System.out.println",
+      "options": ["print", "System.out.println", "console.log", "echo"]
+    },
+    {
+      "question": "Which keyword is used to define a function in Python?",
+      "answer": "def",
+      "options": ["function", "def", "fun", "define"]
+    },
+    {
+      "question": "Which keyword is used to define a method in Java?",
+      "answer": "void",
+      "options": ["def", "method", "void", "func"]
+    },
+    {
+      "question": "Which Java keyword creates an object?",
+      "answer": "new",
+      "options": ["new", "create", "init", "make"]
+    },
+    {
+      "question": "Which symbol is used for single-line comments in Python?",
+      "answer": "#",
+      "options": ["#", "//", "/*", "--"]
+    },
+    {
+      "question": "Which symbol is used for single-line comments in Java?",
+      "answer": "//",
+      "options": ["#", "//", "/*", "--"]
+    },
+    {
+      "question": "Which data type represents whole numbers in Java?",
+      "answer": "int",
+      "options": ["int", "float", "double", "String"]
+    },
+    {
+      "question": "Which data type represents whole numbers in Python?",
+      "answer": "int",
+      "options": ["int", "float", "str", "bool"]
+    },
+    {
+      "question": "What is the Python equivalent of Java's ArrayList?",
+      "answer": "list",
+      "options": ["list", "tuple", "set", "dict"]
+    },
+    {
+      "question": "Which Java collection does not allow duplicate values?",
+      "answer": "Set",
+      "options": ["List", "Set", "Map", "ArrayList"]
+    },
+    {
+      "question": "Which Python collection does not allow duplicate values?",
+      "answer": "set",
+      "options": ["list", "tuple", "set", "dict"]
+    },
+    {
+      "question": "Which JavaScript keyword declares a variable with block scope?",
+      "answer": "let",
+      "options": ["var", "let", "const", "define"]
+    },
+    {
+      "question": "Which JavaScript keyword declares a constant?",
+      "answer": "const",
+      "options": ["let", "var", "const", "static"]
+    },
+    {
+      "question": "Which HTML tag is used for the largest heading?",
+      "answer": "h1",
+      "options": ["h1", "h6", "header", "head"]
+    },
+    {
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "answer": "a",
+      "options": ["a", "link", "href", "url"]
+    },
+    {
+      "question": "Which CSS property changes text colour?",
+      "answer": "color",
+      "options": ["color", "font-style", "background", "text-align"]
+    },
+    {
+      "question": "Which CSS property controls spacing inside an element?",
+      "answer": "padding",
+      "options": ["margin", "padding", "border", "gap"]
+    },
+    {
+      "question": "Which CSS property controls spacing outside an element?",
+      "answer": "margin",
+      "options": ["padding", "margin", "border", "width"]
+    },
+    {
+      "question": "Which algorithm has an average time complexity of O(n log n)?",
+      "answer": "Merge sort",
+      "options": ["Bubble sort", "Merge sort", "Linear search", "Insertion sort"]
+    },
+    {
+      "question": "Which sorting algorithm is generally the slowest for large lists?",
+      "answer": "Bubble sort",
+      "options": ["Merge sort", "Quick sort", "Bubble sort", "Heap sort"]
+    },
+    {
+      "question": "Which algorithm is used to search a sorted list efficiently?",
+      "answer": "Binary search",
+      "options": ["Linear search", "Binary search", "Depth-first search", "Bubble sort"]
+    },
+    {
+      "question": "What is the time complexity of binary search?",
+      "answer": "O(log n)",
+      "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"]
+    },
+    {
+      "question": "Which testing level focuses on individual components?",
+      "answer": "Unit testing",
+      "options": ["Integration testing", "System testing", "Unit testing", "Acceptance testing"]
+    },
+    {
+      "question": "Which testing ensures components work together?",
+      "answer": "Integration testing",
+      "options": ["Unit testing", "Integration testing", "Smoke testing", "Regression testing"]
+    },
+    {
+      "question": "What does DRY stand for?",
+      "answer": "Don't Repeat Yourself",
+      "options": ["Do Repeat Yourself", "Don't Repeat Yourself", "Develop Rapidly Yourself", "Don't Refactor Yourself"]
+    },
+    {
+      "question": "What does SOLID represent?",
+      "answer": "Five object-oriented design principles",
+      "options": ["A programming language", "A testing framework", "Five object-oriented design principles", "A database model"]
+    },
+    {
+      "question": "Which SOLID principle means a class should have one reason to change?",
+      "answer": "Single Responsibility Principle",
+      "options": ["Open/Closed Principle", "Single Responsibility Principle", "Liskov Substitution Principle", "Interface Segregation Principle"]
+    },
+    {
+      "question": "Which SOLID principle promotes using interfaces instead of concrete classes?",
+      "answer": "Dependency Inversion Principle",
+      "options": ["Single Responsibility Principle", "Open/Closed Principle", "Dependency Inversion Principle", "Liskov Substitution Principle"]
+    },
+    {
+      "question": "Which principle states software entities should be open for extension but closed for modification?",
+      "answer": "Open/Closed Principle",
+      "options": ["Single Responsibility Principle", "Open/Closed Principle", "Interface Segregation Principle", "DRY"]
+    },
+    {
+      "question": "What is high cohesion?",
+      "answer": "A class focused on a single responsibility",
+      "options": ["Many unrelated responsibilities", "A class focused on a single responsibility", "Strong dependency on other classes", "Large number of methods"]
+    },
+    {
+      "question": "What is low coupling?",
+      "answer": "Minimal dependency between classes",
+      "options": ["Many dependencies", "Tight binding between classes", "Minimal dependency between classes", "Shared global state"]
+    },
+    {
+      "question": "Why is low coupling desirable?",
+      "answer": "It makes code easier to maintain",
+      "options": ["It increases complexity", "It makes code harder to test", "It makes code easier to maintain", "It slows development"]
+    },
+    {
+      "question": "Which Python keyword is used to handle exceptions?",
+      "answer": "try",
+      "options": ["catch", "except", "try", "error"]
+    },
+    {
+      "question": "Which Java keyword is used to handle exceptions?",
+      "answer": "try",
+      "options": ["handle", "try", "except", "error"]
+    },
+    {
+      "question": "Which Python keyword catches an exception?",
+      "answer": "except",
+      "options": ["catch", "except", "error", "handle"]
+    },
+    {
+      "question": "Which Java keyword catches an exception?",
+      "answer": "catch",
+      "options": ["except", "catch", "handle", "error"]
+    },
+    {
+      "question": "Which Java access modifier allows access only within the same class?",
+      "answer": "private",
+      "options": ["public", "protected", "private", "default"]
+    },
+    {
+      "question": "Which Java access modifier allows access from anywhere?",
+      "answer": "public",
+      "options": ["private", "protected", "default", "public"]
+    },
+    {
+      "question": "Which Python feature is similar to Java interfaces?",
+      "answer": "Abstract base classes",
+      "options": ["Modules", "Decorators", "Abstract base classes", "Packages"]
+    },
+    {
+      "question": "Which JavaScript method adds an item to the end of an array?",
+      "answer": "push",
+      "options": ["add", "push", "append", "insert"]
+    },
+    {
+      "question": "Which JavaScript method removes the last item from an array?",
+      "answer": "pop",
+      "options": ["remove", "delete", "pop", "shift"]
+    },
+    {
+      "question": "Which HTML tag is used to group content semantically?",
+      "answer": "section",
+      "options": ["div", "span", "section", "br"]
+    },
+    {
+      "question": "Which CSS layout model is best for one-dimensional layouts?",
+      "answer": "Flexbox",
+      "options": ["Grid", "Flexbox", "Float", "Position"]
+    },
+    {
+      "question": "Which CSS layout model is best for two-dimensional layouts?",
+      "answer": "Grid",
+      "options": ["Flexbox", "Float", "Grid", "Position"]
+    },
+    {
+      "question": "Which algorithm technique breaks problems into smaller sub-problems?",
+      "answer": "Divide and conquer",
+      "options": ["Greedy", "Brute force", "Divide and conquer", "Backtracking"]
+    },
+    {
+      "question": "Which search algorithm explores nodes level by level?",
+      "answer": "Breadth-first search",
+      "options": ["Depth-first search", "Binary search", "Breadth-first search", "Linear search"]
+    },
+    {
+      "question": "Which search algorithm explores as far as possible down one branch?",
+      "answer": "Depth-first search",
+      "options": ["Breadth-first search", "Binary search", "Depth-first search", "Linear search"]
+    },
+    {
+      "question": "Which testing checks that new changes do not break existing features?",
+      "answer": "Regression testing",
+      "options": ["Unit testing", "Regression testing", "Integration testing", "Acceptance testing"]
+    },
+    {
+      "question": "Which principle encourages small, focused interfaces?",
+      "answer": "Interface Segregation Principle",
+      "options": ["Single Responsibility Principle", "Interface Segregation Principle", "Open/Closed Principle", "DRY"]
+    },
+    {
+      "question": "What does the Liskov Substitution Principle ensure?",
+      "answer": "Subclasses can replace base classes without breaking behaviour",
+      "options": [
+        "Classes should have one responsibility",
+        "Subclasses can replace base classes without breaking behaviour",
+        "Code should not be duplicated",
+        "Interfaces should be small"
+      ]
+    },
+    {
+      "question": "Which Python keyword is used to define a class?",
+      "answer": "class",
+      "options": ["class", "struct", "define", "object"]
+    },
+    {
+      "question": "Which Java keyword is used to define a class?",
+      "answer": "class",
+      "options": ["class", "struct", "define", "object"]
+    },
+    {
+      "question": "Which keyword is used to inherit a class in Java?",
+      "answer": "extends",
+      "options": ["implements", "extends", "inherits", "super"]
+    },
+    {
+      "question": "Which keyword is used to inherit a class in Python?",
+      "answer": "class",
+      "options": ["extends", "inherits", "class", "super"]
+    },
+    {
+      "question": "Which Java keyword prevents a class from being inherited?",
+      "answer": "final",
+      "options": ["static", "private", "final", "sealed"]
+    },
+    {
+      "question": "Which Python keyword prevents further modification of a variable?",
+      "answer": "There is no keyword",
+      "options": ["final", "const", "immutable", "There is no keyword"]
+    },
+    {
+      "question": "Which JavaScript statement runs code based on a condition?",
+      "answer": "if",
+      "options": ["loop", "switch", "if", "when"]
+    },
+    {
+      "question": "Which loop repeats a fixed number of times?",
+      "answer": "for loop",
+      "options": ["while loop", "do-while loop", "for loop", "foreach loop"]
+    },
+    {
+      "question": "Which loop repeats while a condition is true?",
+      "answer": "while loop",
+      "options": ["for loop", "foreach loop", "while loop", "switch"]
+    },
+    {
+      "question": "Which Java collection stores key-value pairs?",
+      "answer": "Map",
+      "options": ["List", "Set", "Map", "Array"]
+    },
+    {
+      "question": "Which Python collection stores key-value pairs?",
+      "answer": "dict",
+      "options": ["list", "tuple", "set", "dict"]
+    },
+    {
+      "question": "Which algorithm finds the shortest path in a weighted graph?",
+      "answer": "Dijkstra's algorithm",
+      "options": ["Depth-first search", "Breadth-first search", "Dijkstra's algorithm", "Bubble sort"]
+    },
+    {
+      "question": "Which testing is performed by end users?",
+      "answer": "Acceptance testing",
+      "options": ["Unit testing", "Integration testing", "System testing", "Acceptance testing"]
+    },
+    {
+      "question": "Which principle helps reduce duplicated code?",
+      "answer": "DRY",
+      "options": ["SOLID", "DRY", "KISS", "YAGNI"]
+    },
+    {
+      "question": "Which principle encourages simple solutions?",
+      "answer": "KISS",
+      "options": ["DRY", "KISS", "SOLID", "YAGNI"]
+    }
+  ]
+}

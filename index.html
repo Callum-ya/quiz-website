@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title> Programming Quiz </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="top">
+      <h1>Quiz</h1>
+      <div class="meta">
+        <span id="progress">0/0</span>
+        <span id="score">Score: 0</span>
+      </div>
+    </div>
+
+    <div id="quiz">
+      <h2 id="question">Loading…</h2>
+      <div id="options" class="options"></div>
+
+      <div class="actions">
+        <button id="nextBtn" class="btn" disabled>Next</button>
+        <button id="restartBtn" class="btn secondary" hidden>Restart</button>
+      </div>
+
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+    </div>
+</div>
+
+  <script src="main.js"></script>
+</body>
+</html>
